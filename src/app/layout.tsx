@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Tech Cosmos · 科技宇宙 — The Universe of Emerging Technology" }],
     title: "Tech Cosmos — The Universe of Emerging Technology",
     description:
       "Five pillars (Energy · Information · Spacetime · Matter · Biology), 16 emerging technologies across cosmic planes, intelligence stack, civilisations compared. A bilingual unified map.",
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Tech Cosmos — The Universe of Emerging Technology",
     description: "Every emerging technology bends one of five aspects of reality. Mapped. Bilingual.",
